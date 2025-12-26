@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>I Love You Animation</title>
+
+  <style>
+    /* Reset + Center */
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #1a1a2e;
+      overflow: hidden;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      position: relative;
+      text-align: center;
+    }
+
+    /* Text */
+    .love_word {
+      font-size: 4rem;
+      font-weight: bold;
+      color: #ff6b6b;
+      text-shadow:
+        0 0 10px #ff6b6b,
+        0 0 20px #ff6b6b,
+        0 0 30px #ff6b6b,
+        0 0 40px #ff6b6b;
+      animation: pulse 2s infinite alternate;
+      z-index: 2;
+      position: relative;
+    }
+
+    /* Floating hearts */
+    .love_horizontal,
+    .love_vertical {
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background: #ff6b6b;
+      border-radius: 50%;
+      opacity: 0.8;
+      animation: float-up 6s infinite ease-in;
+    }
+
+    .love_horizontal {
+      left: 20%;
+      animation-delay: 0s;
+    }
+
+    .love_vertical {
+      left: 70%;
+      animation-delay: 1.5s;
+    }
+
+    /* Animations */
+    @keyframes float-up {
+      0% {
+        transform: translateY(100px);
+        opacity: 0;
+      }
+      50% {
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-200px);
+        opacity: 0;
+      }
+    }
+
+    @keyframes pulse {
+      from {
+        text-shadow: 0 0 10px #ff6b6b;
+      }
+      to {
+        text-shadow: 0 0 25px #ff6b6b, 0 0 40px #ff6b6b;
+      }
+    }
+  </style>
+</head
