@@ -6,7 +6,7 @@
   <title>I Love You Animation</title>
 
   <style>
-    /* Reset + Center */
+    /* Reset & Center */
     body, html {
       margin: 0;
       padding: 0;
@@ -32,14 +32,13 @@
       text-shadow:
         0 0 10px #ff6b6b,
         0 0 20px #ff6b6b,
-        0 0 30px #ff6b6b,
-        0 0 40px #ff6b6b;
+        0 0 30px #ff6b6b;
       animation: pulse 2s infinite alternate;
       z-index: 2;
       position: relative;
     }
 
-    /* Floating hearts */
+    /* Hearts */
     .love_horizontal,
     .love_vertical {
       position: absolute;
@@ -52,7 +51,7 @@
     }
 
     .love_horizontal {
-      left: 20%;
+      left: 30%;
       animation-delay: 0s;
     }
 
@@ -61,7 +60,6 @@
       animation-delay: 1.5s;
     }
 
-    /* Animations */
     @keyframes float-up {
       0% {
         transform: translateY(100px);
@@ -77,12 +75,17 @@
     }
 
     @keyframes pulse {
-      from {
-        text-shadow: 0 0 10px #ff6b6b;
-      }
-      to {
-        text-shadow: 0 0 25px #ff6b6b, 0 0 40px #ff6b6b;
-      }
+      from { text-shadow: 0 0 10px #ff6b6b; }
+      to { text-shadow: 0 0 30px #ff6b6b; }
     }
   </style>
-</head
+</head>
+
+<body>
+  <div class="container">
+    <div class="love_horizontal"></div>
+    <div class="love_vertical"></div>
+    <div class="love_word">I Love You ❤️</div>
+  </div>
+</body>
+</html>
